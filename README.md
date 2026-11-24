@@ -10,7 +10,7 @@ presents the opening for liquid handling, then recaps and verifies closure.
 Ambiguity triggers recovery or a safe stop.
 
 **[Live site](https://di-omics.github.io/bay-hack/)** /
-**[Pitch slide](docs/slide.html)** /
+**[Pitch slide](https://di-omics.github.io/bay-hack/slide.html)** /
 **[Track C build guide](TRACK_C.md)** /
 **[On-site runbook](TRACK_C_ONSITE.md)** /
 **[Hardware and labware](TRACK_C_HARDWARE.md)** /

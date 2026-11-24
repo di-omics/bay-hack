@@ -81,7 +81,7 @@ fallback video. Freeze at least two hours before submission.
 
 ## Git workflow
 
-- Author and committer: `di-omics <di.autonomouslab@gmail.com>`.
+- Author and committer: `di-omics`.
 - Use factual Conventional Commit subjects.
 - Never add assistant attribution, generated-by notes, or co-author trailers.
 - Never use em dashes in repository text.

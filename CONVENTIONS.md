@@ -63,18 +63,18 @@ not delete them or make them the primary public story.
 
 - Dexterity: `plr_lr.manipulation.DecapSkill` and `RecapSkill`
 - Liquid handling: `plr_mcp.lab.Lab`
-- Protocol compilation and volume qualification: `plr-epigenome`
+- Protocol compilation and volume qualification: `plr-epigenome` (private)
 - Scientific optimization: `ml-bio-eval/lab-world-model`
 - Physical world: organizer-supplied Zeon workflow or skill executor
 
 Supported paths are derived from the current repository root:
 
 - `../plr-mcp`
-- `../plr-epigenome`
+- `../plr-epigenome` (private)
 - `../plr-lab-robot`
 - `../ml-bio-eval/lab-world-model`
 - `../../lab-automation/plr-mcp`
-- `../../lab-automation/plr-epigenome`
+- `../../lab-automation/plr-epigenome` (private)
 - `../../lab-automation/plr-lab-robot`
 - `../../research-and-ml/ml-bio-eval/lab-world-model`
 
