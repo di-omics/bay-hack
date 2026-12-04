@@ -328,10 +328,10 @@ async function run(){
   const d=await (await fetch('/api/run?seed='+seed)).json();
   if(d.error){ $('#status').textContent=d.error; return; }
   const replay=d.mode==='receipt-replay';
-  $('#run').textContent=replay?'↻ Reload receipt':'▶ Run the loop';
+  $('#run').textContent=replay?'\u21bb Reload receipt':'\u25b6 Run the loop';
   $('#seed').disabled=replay;
   $('#seed').closest('label').style.display=replay?'none':'';
-  $('#status').textContent=replay?'safe receipt replay · zero hardware commands':'';
+  $('#status').textContent=replay?'safe receipt replay \u00b7 0 hardware commands':'';
   // banner
   const b=$('#banner');
   b.className='banner';
@@ -366,7 +366,7 @@ async function run(){
     ['MEASURE '+accepted.measurement.provenance.toUpperCase(), true],
     ['VOLUME GATE '+accepted.physical_verification.provenance.toUpperCase(), accepted.physical_verification.rhodamine.passed],
     ['CV '+accepted.physical_verification.provenance.toUpperCase(), accepted.physical_verification.cv.passed],
-    ['OBJECTIVE ≥'+accepted.acceptance.target_signal.toFixed(2), accepted.acceptance.target_met],
+    ['OBJECTIVE \u2265'+accepted.acceptance.target_signal.toFixed(2), accepted.acceptance.target_met],
     ['UNCERTAINTY '+accepted.acceptance.uncertainty.toFixed(3), accepted.acceptance.conformal_decision==='ACCEPT'],
     ['MODEL UPDATED', accepted.world_model.updated],
     ['FOLLOW-UP '+d.ledger.follow_up.execution.backend.toUpperCase(), d.ledger.follow_up.execution.passed],

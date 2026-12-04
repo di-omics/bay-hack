@@ -28,11 +28,11 @@ from .assay import FollowUpAction, LiquidHandlingAssay, LiquidHandlingPlan
 from .ledger import TrustLedger
 
 
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 # DESIGN: the world model proposes the next experiment
 #   SEAM: replace WorldModel with ml-bio-eval/lab-world-model
 #         (GP surrogate + multi-objective Bayesian optimization, ParEGO).
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 class WorldModel:
     """A tiny GP-lite surrogate over a 1-D design x in [0, 1].
 
@@ -77,12 +77,12 @@ class WorldModel:
         return self.xs[i], self.ys[i]
 
 
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 # BUILD / TEST: execute the design on the bench and read it out
 #   SEAM: replace Bench with plr-mcp tools:
 #         plr_setup_deck -> plr_transfer(...) -> plr_read_plate(mode="fluorescence")
 #         and plr-lab-robot Workcell.move_plate / vision_guided_pick / DecapSkill.
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 @dataclass
 class Bench:
     """Simulated liquid handler + fluorescence reader with realistic error.
@@ -128,15 +128,15 @@ class Bench:
         out = []
         for v in (2.0, 5.0, 10.0, 20.0, 50.0):
             actual = v * (1 - self.pipetting_bias) * (1 + self.rng.uniform(-0.01, 0.01))
-            out.append((v, 12.5 * actual))       # reader counts ∝ volume
+            out.append((v, 12.5 * actual))       # reader counts proportional to volume
         return out
 
 
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 # VERIFY: did the robot dispense what the code said? did the step execute?
 #   SEAM: replace with plr-epigenome tipseq_plr/validation/rhodamine.py
 #         and steps/vision.py (SimVision / LabCvVision backed by lab-cv).
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 def rhodamine_gate(series: list[tuple[float, float]], r2_min: float = 0.995) -> dict:
     """Linear-fit R^2 on the volume->signal ladder. Proof the VOLUMES are real."""
     n = len(series)
@@ -157,10 +157,10 @@ def cv_checkpoint(fault: bool = False) -> dict:
     return {"passed": not fault, "note": "bead pellet formed" if not fault else "FAULT: bead loss"}
 
 
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 # LEARN: decide accept / escalate, then update the world model
 #   SEAM: replace with ml-bio-eval split-conformal accept/reject/escalate gate.
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 def conformal_gate(uncertainty: float, accept_below: float = 0.55,
                    escalate_below: float = 0.85) -> str:
     if uncertainty < accept_below:

@@ -7,7 +7,8 @@
 **Track C entry for the 24hr AI for Science World Models Hack at Zeon
 Systems.** A robot uncaps a tube, independently verifies that the cap is off,
 presents the opening for liquid handling, then recaps and verifies closure.
-Ambiguity triggers recovery or a safe stop.
+Ambiguity triggers recovery or a safe stop. The built-in motion is simulated and the
+built-in camera check is modeled.
 
 **[Live site](https://di-omics.github.io/bay-hack/)** /
 **[Pitch slide](https://di-omics.github.io/bay-hack/slide.html)** /
@@ -45,7 +46,7 @@ python3 -m bayhack.track_c_dashboard
 # open http://127.0.0.1:8000
 ```
 
-The dashboard has three stage-safe buttons:
+The dashboard has 3 stage-safe buttons:
 
 - **Run clean loop:** verifies a nominal open, handoff, and closure.
 - **Inject partial uncap:** catches an uncertain cap state, re-localizes,
@@ -54,7 +55,7 @@ The dashboard has three stage-safe buttons:
   stays ambiguous after the retry budget.
 
 Every value is labeled. The built-in motion is simulated execution. The
-built-in camera observation is modeled. Receipt replay always issues zero
+built-in camera observation is modeled. Receipt replay always issues 0
 hardware commands.
 
 ## Why this maps directly to Track C
@@ -68,7 +69,7 @@ hardware commands.
 | Self-aligning fixtures | configurable split-collar nest with cap parking pocket |
 | Transparent or reflective objects | confidence threshold and explicit ambiguity state |
 
-The demo is deliberately narrow. It proves one lab capability end to end
+The demo is deliberately narrow. It proves 1 lab capability end to end
 instead of showing many unverified motions.
 
 ## Physical state is evidence, not an internal flag
@@ -109,7 +110,7 @@ Example camera evidence:
 
 ## Compose the shipped di-omics arm stack
 
-`plr-lab-robot` already contains real simulation-first `DecapSkill` and
+[`plr-lab-robot`](https://github.com/di-omics/plr-lab-robot) already contains real simulation-first `DecapSkill` and
 `RecapSkill` choreography. bay-hack adds the independent physical-verification
 and recovery layer around those skills.
 

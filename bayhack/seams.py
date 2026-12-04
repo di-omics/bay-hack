@@ -32,9 +32,9 @@ def _run(coro):
     return asyncio.run(coro)
 
 
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 # EXECUTE  --  plr-mcp  (Physical MCP: build the reaction + read the plate)
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 class PlrMcpBench:
     """Drop-in for loop.Bench that runs the build + read through the REAL plr-mcp
     Lab on the chatterbox backend (no hardware, no MCP server needed).
@@ -191,9 +191,9 @@ class PlrMcpBench:
         return True
 
 
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 # VERIFY (volumes)  --  plr-epigenome  (the real Rhodamine-B gate)
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 def rhodamine_gate_real(series, min_r2: float = 0.995, replicates: int = 3) -> dict:
     """Real gate via tipseq_plr.validation.evaluate. bayhack's (uL, signal) ladder
     becomes the standard curve; `replicates` synthetic test wells per volume let
@@ -225,9 +225,9 @@ def rhodamine_gate_real(series, min_r2: float = 0.995, replicates: int = 3) -> d
             "liquid_tested": tier == "liquid_tested", "reasons": v.get("reasons", [])}
 
 
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 # VERIFY (steps)  --  plr-epigenome  (the real CV checkpoint)
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 def cv_checkpoint_real(fault: bool = False, checkpoint: str | None = None) -> dict:
     """Real CV checkpoint via tipseq_plr.steps.vision.SimVision. Returns the
     loop-compatible {passed, note}. (LabCvVision -- real camera + di-omics/lab-cv
@@ -244,9 +244,9 @@ def cv_checkpoint_real(fault: bool = False, checkpoint: str | None = None) -> di
     return {"passed": verdict.ok, "note": verdict.detail or "ok", "checkpoint": cp}
 
 
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 # PLAN  --  plr-epigenome  (NL -> protocol, the sow compiler)
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 def plan_from_text(text: str) -> dict:
     """Real NL->protocol via tipseq_plr.sow. Returns the compiled plan dict
     (sync, hardware-free) -- routed method + samples/targets + validation tier."""
@@ -258,12 +258,12 @@ def plan_from_text(text: str) -> dict:
     return compile_run(SoW.from_text(text)).plan()
 
 
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 # DESIGN + LEARN  --  ml-bio-eval / labworld  (GP world model + conformal gate)
 #   NOTE: labworld optimizes a real 4-D protocol space (input_dna_ng, pcr_cycles,
 #   bead_ratio, primer_conc_uM) over 3 objectives -- it does NOT fit loop.py's toy
 #   1-D x. So this is the *real* world-model path, reported on its own terms.
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 def real_world_model_run(n_iter: int = 30, seed: int = 0, cal_n: int = 40) -> dict:
     """Run the REAL GP + ParEGO optimizer and the REAL split-conformal QC gate on
     labworld's native assay. Returns runs-to-first-acceptance and the gate's
@@ -299,9 +299,9 @@ def real_world_model_run(n_iter: int = 30, seed: int = 0, cal_n: int = 40) -> di
     }
 
 
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 # DEXTERITY  --  plr-lab-robot  (arm move a plate, sim; Track C bonus)
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 def dexterity_checkpoint() -> dict:
     """Real arm choreography via plr_lr Workcell.sim(): stand up the arm, move a
     plate between two taught sites (no hardware). Swap SimulationArmBackend for a
@@ -404,7 +404,7 @@ def tube_access_checkpoint() -> dict:
     return _run(_go())
 
 
-# ─────────────────────────────────────────────────────────────────────────────
+# -----------------------------------------------------------------------------
 def seam_status() -> dict:
     """Which real repos are importable right now (for the demo header)."""
     import importlib

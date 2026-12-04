@@ -92,7 +92,7 @@ def main():
     grid = 26   # a 1-knob exhaustive sweep, for contrast
     print()
     if hit:
-        print(f"✓ recovered optimum x*≈{loop.bench.x_star:.2f} at x={bx:.3f} "
+        print(f"\u2713 recovered optimum x*\u2248{loop.bench.x_star:.2f} at x={bx:.3f} "
               f"(signal {by:.3f}) in {loop.runs_used} runs, vs ~{grid} for a grid sweep.")
     else:
         print(f"best x={bx:.3f} (target {loop.bench.x_star:.2f}) after {loop.runs_used} runs.")
