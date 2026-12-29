@@ -194,7 +194,7 @@ described as physical execution.
 - [`event-prep/`](event-prep/): preparation notes for the event, kept as a record
 - [`event-prep/TRACK_C_ONSITE.md`](event-prep/TRACK_C_ONSITE.md): venue integration and demo freeze
 - [`event-prep/TRACK_C_HARDWARE.md`](event-prep/TRACK_C_HARDWARE.md): what to bring and measure
-- [`event-prep/STRATEGY.md`](event-prep/STRATEGY.md): scoring strategy and pitch
+- [`event-prep/STRATEGY.md`](event-prep/STRATEGY.md): scoring strategy and the talk for judges
 - [`HOUSE_RULES.md`](HOUSE_RULES.md): authorship, evidence, and Git rules
 
 ## Reference

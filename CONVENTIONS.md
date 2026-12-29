@@ -55,7 +55,7 @@ not delete them or make them the primary public story.
 - `TRACK_C.md`: system and evidence contract
 - `event-prep/TRACK_C_ONSITE.md`: integration ladder and demo freeze
 - `event-prep/TRACK_C_HARDWARE.md`: labware, measurements, and packing list
-- `event-prep/STRATEGY.md`: scoring strategy and pitch
+- `event-prep/STRATEGY.md`: scoring strategy and the talk for judges
 - `event-prep/KICKOFF_PROMPT.md`: venue coding-agent handoff
 
 ## Supporting seams
