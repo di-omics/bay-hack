@@ -259,7 +259,7 @@ def plan_from_text(text: str) -> dict:
 
 
 # -----------------------------------------------------------------------------
-# DESIGN + LEARN  --  ml-bio-eval / labworld  (GP world model + conformal gate)
+# DESIGN + LEARN  --  ml-design-loops / labworld  (GP world model + conformal gate)
 #   NOTE: labworld optimizes a real 4-D protocol space (input_dna_ng, pcr_cycles,
 #   bead_ratio, primer_conc_uM) over 3 objectives -- it does NOT fit loop.py's toy
 #   1-D x. So this is the *real* world-model path, reported on its own terms.
@@ -275,7 +275,7 @@ def real_world_model_run(n_iter: int = 30, seed: int = 0, cal_n: int = 40) -> di
         from labworld.qc_gate import ConformalQCGate
     except ImportError as e:
         raise SeamUnavailable(
-            "labworld not importable: add ml-bio-eval/lab-world-model to PYTHONPATH") from e
+            "labworld not importable: add ml-design-loops/lab-world-model to PYTHONPATH") from e
 
     rr = parego(n_iter=n_iter, seed=seed)
     rng = np.random.default_rng(seed)

@@ -13,7 +13,7 @@ The official Zeon integration is not a generic SDK client or a SCARA backend.
 It is a Zeon project containing Python skills, workflows, worlds, objects, and
 anchors. Keep this module as the PyLabRobot choreography fallback. On-site, map
 verified TEM-1 assignments into the organizer's supplied Zeon skills as described
-in `ZEON_NATIVE_INTEGRATION.md`. Do not replace these methods with guessed SDK
+in `event-prep/ZEON_NATIVE_INTEGRATION.md`. Do not replace these methods with guessed SDK
 calls.
 
 This module imports pylabrobot lazily/guarded, so the pure-sim bay-hack path still

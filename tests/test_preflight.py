@@ -23,6 +23,10 @@ def test_repo_candidates_cover_sibling_and_categorized_layouts(tmp_path):
         in candidates["plr-mcp"]
     )
     assert (
+        root.parent / "ml-design-loops" / "lab-world-model"
+        in candidates["labworld"]
+    )
+    assert (
         tmp_path
         / "Projects"
         / "research-and-ml"

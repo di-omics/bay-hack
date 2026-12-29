@@ -53,17 +53,17 @@ not delete them or make them the primary public story.
 - `hardware/tube_nest.scad`: parametric split-collar fixture
 - `bayhack/seams.py::tube_access_checkpoint`: real `plr-lab-robot` skill seam
 - `TRACK_C.md`: system and evidence contract
-- `TRACK_C_ONSITE.md`: integration ladder and demo freeze
-- `TRACK_C_HARDWARE.md`: labware, measurements, and packing list
-- `STRATEGY.md`: scoring strategy and pitch
-- `KICKOFF_PROMPT.md`: venue coding-agent handoff
+- `event-prep/TRACK_C_ONSITE.md`: integration ladder and demo freeze
+- `event-prep/TRACK_C_HARDWARE.md`: labware, measurements, and packing list
+- `event-prep/STRATEGY.md`: scoring strategy and pitch
+- `event-prep/KICKOFF_PROMPT.md`: venue coding-agent handoff
 
 ## Supporting seams
 
 - Dexterity: `plr_lr.manipulation.DecapSkill` and `RecapSkill`
 - Liquid handling: `plr_mcp.lab.Lab`
 - Protocol compilation and volume qualification: `plr-epigenome` (private)
-- Scientific optimization: `ml-bio-eval/lab-world-model`
+- Scientific optimization: `ml-design-loops/lab-world-model`
 - Physical world: organizer-supplied Zeon workflow or skill executor
 
 Supported paths are derived from the current repository root:
@@ -71,11 +71,14 @@ Supported paths are derived from the current repository root:
 - `../plr-mcp`
 - `../plr-epigenome` (private)
 - `../plr-lab-robot`
-- `../ml-bio-eval/lab-world-model`
+- `../ml-design-loops/lab-world-model`
+- `../ml-bio-eval/lab-world-model` (old folder name, still searched)
 - `../../lab-automation/plr-mcp`
 - `../../lab-automation/plr-epigenome` (private)
 - `../../lab-automation/plr-lab-robot`
-- `../../research-and-ml/ml-bio-eval/lab-world-model`
+- `../../research-and-ml/ml-design-loops/lab-world-model`
+- `../../research-and-ml/ml-bio-eval/lab-world-model` (old folder name, still
+  searched)
 
 Discover the root with `git rev-parse --show-toplevel`. Verify a checkout before
 importing it. Never hard-code an absolute home path.

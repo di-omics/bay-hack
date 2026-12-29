@@ -47,6 +47,11 @@ def local_repo_candidates(root: Path = ROOT) -> dict[str, tuple[Path, ...]]:
             project_hub / "lab-automation" / "plr-epigenome",
         ),
         "labworld": (
+            root.parent / "ml-design-loops" / "lab-world-model",
+            project_hub
+            / "research-and-ml"
+            / "ml-design-loops"
+            / "lab-world-model",
             root.parent / "ml-bio-eval" / "lab-world-model",
             project_hub
             / "research-and-ml"
@@ -115,19 +120,19 @@ def run_preflight(
 
     required_files = (
         "README.md",
-        "OFFICIAL_TRACK_A_MATERIALS.md",
-        "ADK_PREP.md",
-        "ZEON_NATIVE_INTEGRATION.md",
+        "event-prep/OFFICIAL_TRACK_A_MATERIALS.md",
+        "event-prep/ADK_PREP.md",
+        "event-prep/ZEON_NATIVE_INTEGRATION.md",
         "TEM1_TRACK_A.md",
         "ACCEPTANCE.md",
         "HOUSE_RULES.md",
-        "HARDWARE_KIT.md",
+        "event-prep/HARDWARE_KIT.md",
         "MEASUREMENT_ADAPTERS.md",
         "VERIFICATION_ADAPTERS.md",
-        "ONSITE_RUNBOOK.md",
+        "event-prep/ONSITE_RUNBOOK.md",
         "TRACK_C.md",
-        "TRACK_C_ONSITE.md",
-        "TRACK_C_HARDWARE.md",
+        "event-prep/TRACK_C_ONSITE.md",
+        "event-prep/TRACK_C_HARDWARE.md",
         "bayhack/assay.py",
         "bayhack/loop.py",
         "bayhack/safety.py",

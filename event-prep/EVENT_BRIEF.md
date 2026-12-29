@@ -19,8 +19,8 @@ Build a new robotic capability for the lab. The official directions include:
 - build self-aligning or error-tolerant fixtures
 
 TubeProof directly targets container handling, physical verification, failure
-recovery, and self-aligning fixtures. It preserves the user's liquid-handling
-strength by turning verified cap removal into a pipetting handoff.
+recovery, and self-aligning fixtures. It keeps liquid handling at the center by
+turning verified cap removal into a pipetting handoff.
 
 ## Announced Track C hardware
 
@@ -34,22 +34,7 @@ the venue before integration.
 Track A hunts for TEM-1 beta-lactamase inhibitors using cell-free expression,
 nitrocefin kinetics, robotic liquid handling, and an adaptive round 2. The
 complete Track A build remains in this repository. See
-`OFFICIAL_TRACK_A_MATERIALS.md` and `TEM1_TRACK_A.md`.
-
-## Logistics
-
-- Saturday doors: 9:30 AM
-- Kickoff: 10:00 AM sharp
-- Team finalization: 11:00 AM
-- Dinner and roundtables: 6:00 PM
-- Midnight snack: 12:00 AM
-- Sunday doors: 8:00 AM
-- Final submission: 2:30 PM
-- Live showcase: 3:30 to 4:30 PM
-- Demos and pitching: 4:30 to 5:30 PM
-
-Bring a laptop, charger, notebook, water bottle, coding agent, and extra layer.
-Street parking is limited.
+`OFFICIAL_TRACK_A_MATERIALS.md` and `../TEM1_TRACK_A.md`.
 
 ## Facts owed before physical motion
 

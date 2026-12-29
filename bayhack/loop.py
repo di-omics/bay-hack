@@ -30,7 +30,7 @@ from .ledger import TrustLedger
 
 # -----------------------------------------------------------------------------
 # DESIGN: the world model proposes the next experiment
-#   SEAM: replace WorldModel with ml-bio-eval/lab-world-model
+#   SEAM: replace WorldModel with ml-design-loops/lab-world-model
 #         (GP surrogate + multi-objective Bayesian optimization, ParEGO).
 # -----------------------------------------------------------------------------
 class WorldModel:
@@ -38,7 +38,7 @@ class WorldModel:
 
     Predicts mean + uncertainty by Gaussian-kernel weighting of observations,
     and proposes the next x by UCB (mean + kappa * uncertainty). Stand-in for
-    the real GP + ParEGO acquisition in ml-bio-eval/lab-world-model.
+    the real GP + ParEGO acquisition in ml-design-loops/lab-world-model.
     """
 
     def __init__(self, lengthscale: float = 0.12, kappa: float = 0.9):
@@ -159,7 +159,7 @@ def cv_checkpoint(fault: bool = False) -> dict:
 
 # -----------------------------------------------------------------------------
 # LEARN: decide accept / escalate, then update the world model
-#   SEAM: replace with ml-bio-eval split-conformal accept/reject/escalate gate.
+#   SEAM: replace with ml-design-loops split-conformal accept/reject/escalate gate.
 # -----------------------------------------------------------------------------
 def conformal_gate(uncertainty: float, accept_below: float = 0.55,
                    escalate_below: float = 0.85) -> str:

@@ -1,9 +1,9 @@
 # Paste this into the coding agent at the venue
 
-Read `README.md`, `TRACK_C.md`, `TRACK_C_ONSITE.md`, `STRATEGY.md`,
-`HOUSE_RULES.md`, and `CONVENTIONS.md`. Track C is the primary entry. The project is
-TubeProof: verified tube uncapping and recapping for liquid handling. Preserve
-the complete Track A code as a fallback.
+Read `README.md`, `TRACK_C.md`, `event-prep/TRACK_C_ONSITE.md`,
+`event-prep/STRATEGY.md`, `HOUSE_RULES.md`, and `CONVENTIONS.md`. Track C is the
+primary entry. The project is TubeProof: verified tube uncapping and recapping
+for liquid handling. Preserve the complete Track A code as a fallback.
 
 Before editing:
 

@@ -109,10 +109,10 @@ def main():
         print(f"trust receipt: {destination}")
 
     print("\nEvery stage above is a seam to a real @di-omics repo:")
-    print("  Design  -> ml-bio-eval/lab-world-model (GP + ParEGO)")
+    print("  Design  -> ml-design-loops/lab-world-model (GP + ParEGO)")
     print("  Execute -> plr-mcp (plr_transfer, plr_read_plate)")
     print("  Verify  -> plr-epigenome validation/rhodamine.py + lab-cv")
-    print("  Learn   -> assay objective + ml-bio-eval split-conformal uncertainty")
+    print("  Learn   -> assay objective + ml-design-loops split-conformal uncertainty")
     print("Swap them in on your machine, then swap the arm backend for")
     print("ZeonArmBackend (zeon_bridge.py) to drive Zeon's platform.")
 

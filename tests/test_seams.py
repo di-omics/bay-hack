@@ -3,7 +3,7 @@ CI (which installs only pytest) stays green while these run locally where the
 repos are installed:
 
     pip install -e ../plr-mcp -e ../plr-epigenome -e ../plr-lab-robot
-    PYTHONPATH=../../ml-bio-eval/lab-world-model pytest -q
+    PYTHONPATH=../../ml-design-loops/lab-world-model pytest -q
 """
 import pytest
 

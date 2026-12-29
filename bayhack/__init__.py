@@ -4,7 +4,7 @@ The primary Track C path uncaps a tube, independently verifies cap removal,
 presents the opening for liquid handling, then recaps and verifies closure. The
 Track A TEM-1 loop remains available as a complete fallback.
 
-  plan (plr-epigenome sow) -> design (ml-bio-eval world model) ->
+  plan (plr-epigenome sow) -> design (ml-design-loops world model) ->
   build/test (plr-mcp) -> verify (Rhodamine gate + lab-cv) ->
   learn (conformal gate) -> repeat, then bridge to Zeon (zeon_bridge).
 """

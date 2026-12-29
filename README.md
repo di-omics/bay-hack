@@ -15,11 +15,8 @@ and the built-in camera check is modeled. No run on a physical arm or camera is
 recorded in this repository.
 
 **[Live site](https://di-omics.github.io/bay-hack/)** /
-**[Pitch slide](https://di-omics.github.io/bay-hack/slide.html)** /
-**[Track C build guide](TRACK_C.md)** /
-**[On-site runbook](TRACK_C_ONSITE.md)** /
-**[Hardware and labware](TRACK_C_HARDWARE.md)** /
-**[Coding-agent handoff](KICKOFF_PROMPT.md)**
+**[Slide](https://di-omics.github.io/bay-hack/slide.html)** /
+**[Track C build guide](TRACK_C.md)**
 
 ```text
 observe capped
@@ -172,8 +169,8 @@ python3 -m bayhack.tem1_dashboard
 ```
 
 See [TEM1_TRACK_A.md](TEM1_TRACK_A.md),
-[OFFICIAL_TRACK_A_MATERIALS.md](OFFICIAL_TRACK_A_MATERIALS.md), and
-[ADK_PREP.md](ADK_PREP.md). Track A remains useful if the assigned hardware or
+[OFFICIAL_TRACK_A_MATERIALS.md](event-prep/OFFICIAL_TRACK_A_MATERIALS.md), and
+[ADK_PREP.md](event-prep/ADK_PREP.md). Track A remains useful if the assigned hardware or
 team makes the biological screen more practical than dexterity.
 
 ## Evidence vocabulary
@@ -194,9 +191,10 @@ described as physical execution.
 - [`hardware/tube_nest.scad`](hardware/tube_nest.scad): configurable fixture
 - [`bayhack/seams.py`](bayhack/seams.py): `plr-lab-robot` and other di-omics seams
 - [`TRACK_C.md`](TRACK_C.md): architecture and camera contract
-- [`TRACK_C_ONSITE.md`](TRACK_C_ONSITE.md): venue integration and demo freeze
-- [`TRACK_C_HARDWARE.md`](TRACK_C_HARDWARE.md): what to bring and measure
-- [`STRATEGY.md`](STRATEGY.md): scoring strategy and pitch
+- [`event-prep/`](event-prep/): preparation notes for the event, kept as a record
+- [`event-prep/TRACK_C_ONSITE.md`](event-prep/TRACK_C_ONSITE.md): venue integration and demo freeze
+- [`event-prep/TRACK_C_HARDWARE.md`](event-prep/TRACK_C_HARDWARE.md): what to bring and measure
+- [`event-prep/STRATEGY.md`](event-prep/STRATEGY.md): scoring strategy and pitch
 - [`HOUSE_RULES.md`](HOUSE_RULES.md): authorship, evidence, and Git rules
 
 ## Reference

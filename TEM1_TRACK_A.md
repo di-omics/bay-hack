@@ -17,7 +17,7 @@ The public guide confirms sfGFP expression, nitrocefin at A490, a 30-second
 kinetic cadence, vehicle controls, no-enzyme controls, and a 95-compound DMSO
 library. Organizer instructions at kickoff are the source of truth for the
 remaining scaled protocol and hardware details. See
-[OFFICIAL_TRACK_A_MATERIALS.md](OFFICIAL_TRACK_A_MATERIALS.md).
+[OFFICIAL_TRACK_A_MATERIALS.md](event-prep/OFFICIAL_TRACK_A_MATERIALS.md).
 
 ## The bay-hack answer
 
@@ -144,7 +144,7 @@ The optional ADK agent wraps the same operations:
 .venv/bin/adk run bayhack_adk
 ```
 
-See [ADK_PREP.md](ADK_PREP.md). The agent decides which deterministic tool to
+See [ADK_PREP.md](event-prep/ADK_PREP.md). The agent decides which deterministic tool to
 call. It does not perform its own numerical analysis or command hardware.
 
 ## Evidence schemas

@@ -5,10 +5,9 @@
 Reports, across many seeds:
   1. runs-to-target vs a ~26-point grid sweep (the world-model efficiency claim),
   2. convergence rate + accuracy of the recovered optimum,
-  3. (optional) the real split-conformal coverage from ml-bio-eval, if installed.
+  3. (optional) the real split-conformal coverage from ml-design-loops, if installed.
 
-It also writes a dependency-free SVG convergence chart (docs/convergence.svg) that
-the README embeds.
+It also writes a dependency-free SVG convergence chart (docs/convergence.svg).
 """
 from __future__ import annotations
 
@@ -62,7 +61,7 @@ def run_benchmark(seeds=range(1, 31)) -> dict:
 
 
 def real_conformal_coverage(seed: int = 0) -> dict | None:
-    """The real split-conformal coverage from ml-bio-eval, if it's importable."""
+    """The real split-conformal coverage from ml-design-loops, if it's importable."""
     try:
         from .seams import real_world_model_run
         return real_world_model_run(n_iter=30, seed=seed)
