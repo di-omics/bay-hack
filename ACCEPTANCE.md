@@ -22,9 +22,9 @@ may promote evidence to hardware-validated.
 | Stage | Acceptance criterion | Failure consequence | Current evidence |
 |---|---|---|---|
 | Protocol | Organizer-supplied expression method, substrate, readout, volumes, timing, compound sources, and confirmation are present | physical execution blocked | fail-closed configuration implemented |
-| Protein synthesis | Replicated TEM-1 signal clears the organizer-defined fold threshold over no-template control and the configured CV limit | compound screen blocked | modeled path implemented, real evidence owed on-site |
+| Protein synthesis | Replicated TEM-1 signal clears the organizer-defined fold threshold over no-template control and the configured CV limit | compound screen blocked | modeled path implemented, no real evidence recorded here |
 | Round plan | Valid wells, required replicates, vehicle and no-enzyme controls, known compound IDs, positive dose factors, source wells, concentrations, units, and verified protocol | backend dispatch blocked | implemented and tested |
-| Physical action | Plan passed, deck is clear, E-stop owner is named, human confirms motion, tip policy is safe | no motion | software gate implemented, venue confirmation owed |
+| Physical action | Plan passed, deck is clear, E-stop owner is named, human confirms motion, tip policy is safe | no motion | software gate implemented, no venue confirmation recorded here |
 | Kinetic evidence | Every assigned well has at least three unique time points and finite values | analysis blocked | CSV adapter implemented and tested |
 | Assay quality | Vehicle-control slope exceeds no-enzyme background and Z-prime clears the declared minimum | data quarantined, no model update | implemented and tested |
 | Candidate quality | Inhibition clears the declared threshold and replicate SD stays below its limit | candidate held | implemented and tested |
@@ -70,7 +70,7 @@ factor estimate for the 50 percent inhibition crossing. Until the organizer
 supplies real concentrations and the data support a fitted pharmacology model,
 do not call that value a definitive IC50.
 
-## What is proven before the event
+## What ran in simulation
 
 - Deterministic two-round TEM-1 simulation
 - Balanced controls and replicated candidates
@@ -88,7 +88,7 @@ do not call that value a definitive IC50.
 - Generic liquid-handling fallback and its physical verification adapters
 - Lazy seams to the di-omics robotics stack
 
-## What is owed on-site
+## Not recorded here: needs real hardware and real samples
 
 - Official protocol configuration reviewed by the track lead
 - Real expression evidence

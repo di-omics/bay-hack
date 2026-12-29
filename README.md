@@ -4,11 +4,15 @@
 
 ## TubeProof: verified tube access for liquid handling
 
-**Track C entry for the 24hr AI for Science World Models Hack at Zeon
-Systems.** A robot uncaps a tube, independently verifies that the cap is off,
-presents the opening for liquid handling, then recaps and verifies closure.
-Ambiguity triggers recovery or a safe stop. The built-in motion is simulated and the
-built-in camera check is modeled.
+**Built in July 2026 for Track C of the 24hr AI for Science World Models Hack
+at Zeon Systems.** TubeProof is a controller for 1 robot skill: uncap a tube,
+check with a separate camera observation that the cap is off, present the
+opening for liquid handling, then recap and check closure. An unclear
+observation leads to a retry or a safe stop.
+
+**Status.** The demo is simulated: the built-in motion runs against a simulator
+and the built-in camera check is modeled. No run on a physical arm or camera is
+recorded in this repository.
 
 **[Live site](https://di-omics.github.io/bay-hack/)** /
 **[Pitch slide](https://di-omics.github.io/bay-hack/slide.html)** /
@@ -69,8 +73,8 @@ hardware commands.
 | Self-aligning fixtures | configurable split-collar nest with cap parking pocket |
 | Transparent or reflective objects | confidence threshold and explicit ambiguity state |
 
-The demo is deliberately narrow. It proves 1 lab capability end to end
-instead of showing many unverified motions.
+The demo is deliberately narrow. It shows 1 lab capability end to end in
+simulation instead of many unverified motions.
 
 ## Physical state is evidence, not an internal flag
 
@@ -123,16 +127,7 @@ PY
 ```
 
 The adapter runs cap rotation and thread-pitch lift through the real
-`plr-lab-robot` simulation backend. At the venue, use the organizer's supported
-arm SDK or Zeon project. Do not invent an arm API. Keep the swap behind the
-`TubeActuator` boundary and prove it in simulation before unlocking motion.
-
-## Print the fixture after measuring the venue tube
-
-[`hardware/tube_nest.scad`](hardware/tube_nest.scad) is a configurable
-split-collar nest. It has a funnel entry, an anti-rotation split, mounting holes,
-and a visible cap parking pocket. Measure the exact tube outer diameter first.
-Print a short fit coupon before committing printer time to the full fixture.
+`plr-lab-robot` simulation backend.
 
 ## Zero-motion readiness audit
 
@@ -149,7 +144,25 @@ Preflight proves both Track C outcomes:
 It also exercises the original generic liquid-handling loop and the complete
 Track A TEM-1 build as fallbacks. It never initializes venue hardware.
 
-## Track A remains available as a fallback
+## Notes from event preparation (July 2026)
+
+These 3 notes were written while preparing for the venue and are kept as
+written. They describe plans and fallbacks, not results.
+
+### Venue arm
+
+At the venue, use the organizer's supported arm SDK or Zeon project. Do not
+invent an arm API. Keep the swap behind the `TubeActuator` boundary and prove it
+in simulation before unlocking motion.
+
+### Print the fixture after measuring the venue tube
+
+[`hardware/tube_nest.scad`](hardware/tube_nest.scad) is a configurable
+split-collar nest. It has a funnel entry, an anti-rotation split, mounting holes,
+and a visible cap parking pocket. Measure the exact tube outer diameter first.
+Print a short fit coupon before committing printer time to the full fixture.
+
+### Track A remains available as a fallback
 
 The TEM-1 closed-loop inhibitor campaign is preserved. Nothing was deleted.
 
