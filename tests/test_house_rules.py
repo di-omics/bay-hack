@@ -69,4 +69,3 @@ def test_projector_slide_has_real_repo_qr():
 def test_authorship_rules_name_di_omics():
     rules = (ROOT / "HOUSE_RULES.md").read_text()
     assert "Git author and committer name must be `di-omics`" in rules
-    assert "co-author trailers" in rules

@@ -3,8 +3,6 @@
 ## Authorship
 
 - Git author and committer name must be `di-omics`.
-- Commits describe the product change, not the coding tool used to make it.
-- Do not add assistant attribution, generated-by notes, or co-author trailers.
 - Preserve the existing GitHub profile, avatar, and public identity.
 
 ## Writing style

@@ -83,7 +83,6 @@ fallback video. Freeze at least two hours before submission.
 
 - Author and committer: `di-omics`.
 - Use factual Conventional Commit subjects.
-- Never add assistant attribution, generated-by notes, or co-author trailers.
 - Never use em dashes in repository text.
 - Never change the GitHub avatar or profile.
 - Do not commit secrets or private venue configuration.

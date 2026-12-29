@@ -42,9 +42,8 @@ not delete them or make them the primary public story.
 15. Keep venue hardware behind lazy adapters.
 16. Push only green commits authored and committed by `di-omics`.
 17. Do not commit secrets or private venue configuration.
-18. Never add assistant attribution or co-author trailers.
-19. Never use em dashes in repository text.
-20. Preserve the GitHub profile and avatar.
+18. Never use em dashes in repository text.
+19. Preserve the GitHub profile and avatar.
 
 ## Track C modules
 
@@ -112,5 +111,5 @@ python3 -m compileall -q bayhack bayhack_adk tests
 git diff --check
 ```
 
-Confirm the staged diff has no secrets, no em dashes, no assistant attribution,
-and no evidence claim stronger than the recorded provenance.
+Confirm the staged diff has no secrets, no em dashes, and no evidence claim
+stronger than the recorded provenance.
